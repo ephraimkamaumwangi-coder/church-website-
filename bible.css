@@ -1,0 +1,103 @@
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #f4f8e8;
+}
+
+.bible-container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+}
+
+.bible-container h1 {
+    text-align: center;
+    color: #315c28;
+}
+
+.bible-container > p {
+    text-align: center;
+    color: #666;
+}
+
+.bible-options {
+    display: grid;
+    gap: 12px;
+    margin: 30px 0;
+}
+
+.bible-options select,
+.bible-options button {
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.bible-options button {
+    background: #387c32;
+    color: white;
+    cursor: pointer;
+}
+
+.reading-area {
+    padding: 20px;
+    line-height: 1.9;
+}
+.bible-search {
+    margin: 30px 0;
+    padding: 20px;
+    background: #f4f8e8;
+    border-radius: 10px;
+}
+
+.bible-search h2 {
+    color: #315c28;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 13px 20px;
+    background: #387c32;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #245522;
+}
+
+@media (max-width: 550px) {
+    .search-box {
+        flex-direction: column;
+    }
+}
+
+
+#chapterTitle {
+    color: #315c28;
+}
+
+@media (max-width: 600px) {
+    .bible-container {
+        padding: 15px;
+    }
+}

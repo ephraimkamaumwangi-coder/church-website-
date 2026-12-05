@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Read the Holy Bible</title>
+
+    <link rel="stylesheet" href="bible.css">
+</head>
+
+<body>
+
+    <section class="bible-container">
+
+        <h1>📖 Holy Bible</h1>
+
+        <p>Read and explore God's Word in your preferred language.</p>
+
+
+        <!-- LANGUAGE AND BIBLE SELECTION -->
+
+        <div class="bible-options">
+
+            <label for="language">Select Language</label>
+
+            <select id="language">
+                <option value="">Choose Language</option>
+            </select>
+
+
+            <label for="version">Select Bible Version</label>
+
+            <select id="version">
+                <option value="">Choose Version</option>
+            </select>
+
+
+            <label for="book">Select Book</label>
+
+            <select id="book">
+                <option value="">Choose Book</option>
+            </select>
+
+
+            <label for="chapter">Select Chapter</label>
+
+            <select id="chapter">
+                <option value="">Choose Chapter</option>
+            </select>
+
+
+            <button id="readBible">
+                Read Chapter
+            </button>
+
+        </div>
+
+
+        <!-- BIBLE SEARCH SECTION -->
+
+        <div class="bible-search">
+
+            <h2>Search the Bible</h2>
+
+            <p>Find a Bible book, chapter or verse.</p>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="bibleSearch"
+                    placeholder="Example: John 3:16">
+
+                <button id="searchButton">
+                    Search
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- BIBLE READING AREA -->
+
+        <div class="reading-area">
+
+            <h2 id="chapterTitle">
+                Your Bible reading will appear here
+            </h2>
+
+            <div id="bibleText">
+
+                Select your language, Bible version,
+                book and chapter to begin reading.
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="bible.js"></script>
+
+</body>
+
+</html>
