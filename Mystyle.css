@@ -623,6 +623,74 @@ h3{
     transform: translateY(-3px);
 }
 
+/* EVENTS AND UPDATES SECTION */
+#events-updates {
+    width: 100%;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+#events-updates h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* FLEX CONTAINER */
+.events-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+}
+
+/* BOTH CARDS */
+.weekly-card,
+.upcoming-card {
+    flex: 1 1 280px;
+    max-width: 450px;
+    min-width: 0;
+    padding: 25px;
+    box-sizing: border-box;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.weekly-card:hover,
+.upcoming-card:hover {
+    transform: translateY(-5px);
+}
+
+/* CARD HEADINGS */
+.weekly-card h3,
+.upcoming-card h3 {
+    color: var(--primary--dark);
+    margin-bottom: 12px;
+}
+
+/* WEEKLY EVENTS LIST */
+.weekly-card ul {
+    padding-left: 20px;
+    line-height: 2;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    .events-container {
+        flex-direction: column;
+    }
+
+    .weekly-card,
+    .upcoming-card {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+
 footer{
     text-align: center;
     background-color: var(--primary--dark);
