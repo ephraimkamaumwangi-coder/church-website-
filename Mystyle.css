@@ -735,5 +735,126 @@ footer ul{
     
 }
 
+/* Reset default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Make the website fit the screen */
+html, body {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Images should never overflow their containers */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Flexible sections */
+section {
+    width: 100%;
+    padding: 40px 20px;
+}
+
+/* Responsive cards */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* LARGE DESKTOPS */
+@media screen and (min-width: 1200px) {
+
+    .container {
+        width: 85%;
+    }
+
+}
+
+/* LAPTOPS */
+@media screen and (max-width: 1199px) {
+
+    .container {
+        width: 92%;
+    }
+
+}
+
+/* TABLETS */
+@media screen and (max-width: 768px) {
+
+    section {
+        padding: 30px 15px;
+    }
+
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+}
+
+/* MOBILE PHONES */
+@media screen and (max-width: 480px) {
+
+    .container {
+        width: 100%;
+        padding: 0 12px;
+    }
+
+    section {
+        padding: 25px 12px;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+}
+
+
 
 
