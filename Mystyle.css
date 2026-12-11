@@ -1,44 +1,124 @@
-:root{
-    --primary--color:rgb(133, 23, 133);
-    --primary--light:aliceblue;
-    --primary--dark:rgb(30, 30, 70);
-     --secondary--color:rgb(255, 174, 0);
-    }
 
-html{
+/* =========================================
+   1. ROOT VARIABLES AND GLOBAL SETTINGS
+========================================= */
+
+:root {
+    --primary--color: rgb(133, 23, 133);
+    --primary--light: aliceblue;
+    --primary--dark: rgb(30, 30, 70);
+    --secondary--color: rgb(255, 174, 0);
+
+    --card-background: rgb(231, 228, 235);
+    --accent-green: #8BC34A;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
     scroll-behavior: smooth;
     font-size: 16px;
+    scroll-padding-top: 20px;
 }
-/*body*/
-body{
+
+body {
     margin: 0;
     padding: 0;
-    background-color:var(--primary--light);
-    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    width: 100%;
+    min-width: 320px;
+    overflow-x: hidden;
+
+    background-color: var(--primary--light);
+
+    font-family: 'Inter', system-ui, sans-serif;
     line-height: 1.7;
-    color: var(--primary--dark)
+
+    color: var(--primary--dark);
 }
 
-/*header part*/
+img,
+video,
+iframe {
+    max-width: 100%;
+}
+
+img {
+    display: block;
+}
+
+section {
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+h2 {
+    color: var(--primary--color);
+    font-size: clamp(1.4rem, 3vw, 1.8rem);
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+h3 {
+    text-transform: capitalize;
+    font-weight: 700;
+}
+
+p {
+    overflow-wrap: break-word;
+}
 
 
+/* =========================================
+   2. HEADER
+========================================= */
+
+.main-header {
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.50),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("images/ai gen.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    width: 100%;
+    min-height: 600px;
+
+    text-align: center;
+    position: relative;
+
+    padding: 30px 15px;
+}
+
+.header-content {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+}
 
 .church-title {
     font-family: 'Playfair Display', serif;
-    font-size: 48px;
+    font-size: clamp(1.8rem, 5vw, 3rem);
     font-weight: 700;
     color: white;
     text-align: center;
     text-shadow: 2px 3px 5px black;
-    margin-bottom: 35px;
+    margin: 20px 0 35px;
 }
 
 .church-title span {
+    display: block;
     color: #FFD54F;
 }
 
 
-/* WELCOME SECTION */
+/* Welcome section */
 
 .welcome-section {
     text-align: center;
@@ -46,21 +126,21 @@ body{
 
 .welcome-text {
     font-family: 'Playfair Display', serif;
-    font-size: 32px;
+    font-size: clamp(1.3rem, 3vw, 2rem);
     color: #FFD54F;
     margin-bottom: 10px;
 }
 
 .church-motto {
     font-family: 'Playfair Display', serif;
-    font-size: 25px;
+    font-size: clamp(1rem, 2.5vw, 1.6rem);
     font-style: italic;
     font-weight: bold;
     color: white;
 }
 
 
-/* DECORATIVE LINE */
+/* Decorative line */
 
 .header-decoration {
     display: flex;
@@ -71,9 +151,9 @@ body{
 }
 
 .header-decoration span {
-    width: 150px;
+    width: clamp(50px, 15vw, 150px);
     height: 3px;
-    background: #8BC34A;
+    background: var(--accent-green);
 }
 
 .header-decoration i {
@@ -82,16 +162,19 @@ body{
 }
 
 
-/* NAVIGATION */
+/* =========================================
+   3. NAVIGATION
+========================================= */
 
 .main-navigation {
-    background: rgba(20, 55, 35, 0.82);
+    background: rgba(20, 55, 35, 0.88);
     backdrop-filter: blur(8px);
-    border: 2px solid #8BC34A;
+
+    border: 2px solid var(--accent-green);
     border-radius: 35px;
 
     width: fit-content;
-    max-width: 95%;
+    max-width: 100%;
 
     margin: 25px auto;
     padding: 12px 20px;
@@ -102,7 +185,7 @@ body{
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 25px;
+    gap: 20px;
 
     list-style: none;
     padding: 0;
@@ -112,6 +195,7 @@ body{
 .main-navigation a {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 9px;
 
     color: #F5F5DC;
@@ -129,216 +213,108 @@ body{
 }
 
 .main-navigation a:hover {
-    color: #8BC34A;
+    color: var(--accent-green);
     transform: translateY(-3px);
 }
- @media (max-width: 600px) {
-
-    .church-title {
-        font-size: 27px;
-    }
-
-    .welcome-text {
-        font-size: 23px;
-    }
-
-    .church-motto {
-        font-size: 16px;
-    }
-
-    .header-decoration span {
-        width: 70px;
-    }
-
-    .main-navigation {
-        width: 90%;
-        padding: 12px;
-    }
-
-    .main-navigation ul {
-        gap: 15px;
-    }
-
-    .main-navigation a {
-        font-size: 13px;
-    }
-
-    .main-navigation a i {
-        font-size: 15px;
-    }
-
-}
-.main-header {
-    background-image:
-        linear-gradient(
-            rgba(0, 0, 0, 0.50),
-            rgba(0, 0, 0, 0.55)
-        ),
-        url("images/ai\ gen.png");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    min-height: 650px;
-
-    
-
-    text-align: center;
-    position: relative;
-}
 
 
-header h1{
-    color:aliceblue;
-    font-size: 2.7rem;
-    font-weight: 650;
-    
-}
-header p{
-    font-weight: 650;
-    font-size: 1.7rem;
-    color: var(--secondary--color);
-}
-header nav{
-    color:var(--primary--dark);
-    background-color: rgba(255, 255, 255);
-    backdrop-filter: blur(12px);
-    border-radius: 34px;
-    display: inline-block;
-    padding: 5px 7px;
-    max-width: 90%;
-    margin-bottom: 14px;
+/* =========================================
+   4. MAIN CONTENT
+========================================= */
 
-}
-header nav ul{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 12px;
-    list-style: none;
-
-    
-}
-header nav a{
-    font-weight: 600;
-    border-radius: 12px;
-    padding: 5px 4px;
-    font-size: 0.95rem;
-    display: inline-block;
-    text-transform: capitalize;
-}
-
-/*main*/
-main{
+main {
+    width: 100%;
     max-width: 1200px;
-    padding: 10px 30px;
+
+    padding: 20px;
     margin: 0 auto;
 }
-h2{
-    color: var(--primary--color);
-    font-size: 1.8rem;
-    font-weight: 700;
-    text-transform: capitalize;
-}
-h3{
-    text-transform: capitalize;
-    font-weight: 700;
-}
-
-/*about container */
 
 
-.information-container{
+/* =========================================
+   5. ABOUT SECTION
+========================================= */
+
+.information-container {
     display: flex;
     flex-wrap: wrap;
-    flex-direction:row;
-    align-items: flex-start;
+    align-items: stretch;
     justify-content: space-between;
-    gap: 40px;
-    margin: 30px auto;
-    max-width: 1200px;
 
+    gap: 30px;
+    margin: 30px auto;
+
+    width: 100%;
 }
-#explanation-card{
-    flex: 2;
+
+#explanation-card {
+    flex: 2 1 400px;
+    min-width: 0;
 }
-#explanation-card p{
+
+#explanation-card p {
     font-size: 1.1rem;
     line-height: 1.8rem;
     margin-bottom: 20px;
-
 }
-#direction-card{
-    flex: 1;
-    min-width: 300px;
-    background-color: rgb(231, 228, 235);
-    backdrop-filter: blur(8px);
-    border:1px solid chocolate;
+
+#direction-card {
+    flex: 1 1 250px;
+    min-width: 0;
+
+    background-color: var(--card-background);
+    border: 1px solid chocolate;
     border-radius: 12px;
-    padding :25px;
 
+    padding: 25px;
 }
-@media (max-width:768px){
-    .information-container{
-        flex-direction: column;
-        gap:25px;
-    }
-}
-#direction-card h3{
-    margin-top: 0px;
+
+#direction-card h3 {
+    margin-top: 0;
     margin-bottom: 12px;
     font-size: 1.5rem;
 }
-/*services container*/
 
-    
-     /* Container styling */
 
-/* Main container */
+/* =========================================
+   6. SERVICES SECTION
+========================================= */
+
 .service-container {
     display: grid;
 
-    /* Creates three equal columns when space allows */
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 260px), 1fr));
 
     gap: 25px;
-
     align-items: stretch;
 }
 
-/* All cards share the same characteristics */
 .service-card {
-    background:rgb(231, 228, 235);
+    background: var(--card-background);
 
     width: 100%;
-    min-height: 400px;
+    min-width: 0;
+    min-height: 350px;
 
     padding: 20px;
-    
-
 
     border-radius: 12px;
-
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-
-    box-sizing: border-box;
 }
+
 .service-card img {
     width: 100%;
     height: 200px;
     object-fit: cover;
-    padding: 0px;
     border-radius: 12px;
 }
 
-/* Card headings */
 .service-card h3 {
     text-align: center;
     margin-bottom: 20px;
 }
 
-/* Table styling */
 .service-card table {
     width: 100%;
     border-collapse: collapse;
@@ -351,38 +327,44 @@ h3{
     border-bottom: 1px solid #ddd;
 }
 
-/* Buttons */
+.service-card td {
+    overflow-wrap: break-word;
+}
+
 .youtube-btn {
     display: inline-block;
+
     background: rgb(216, 16, 16);
     color: white;
+
     text-decoration: none;
+
     padding: 10px 20px;
     border-radius: 6px;
 }
 
-/* Responsive design */
-@media (max-width: 850px) {
-    .service-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
+
+/* =========================================
+   7. RESOURCES SECTION
+========================================= */
+
+.resources-container {
+    width: 100%;
+    min-width: 0;
 }
 
-@media (max-width: 550px) {
-    .service-container {
-        grid-template-columns: 1fr;
-    }
-}
 .bible-card {
-    width: 280px;
+    width: 100%;
+    max-width: 280px;
+
     padding: 15px;
     text-align: center;
+
     border-radius: 12px;
-    background:var(--primary--light);
+    background: var(--primary--light);
+
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
     overflow: hidden;
-    box-sizing: border-box;
-    
 }
 
 .bible-card img {
@@ -390,6 +372,7 @@ h3{
     height: 180px;
     object-fit: contain;
     border-radius: 10px;
+
     cursor: pointer;
     transition: transform 0.3s;
 }
@@ -401,24 +384,58 @@ h3{
 .bible-btn {
     display: inline-block;
     padding: 10px 20px;
+
     background: #387c32;
     color: white;
+
     text-decoration: none;
     border-radius: 6px;
 }
-.songs-container{
-    display:flex;
+
+
+/* =========================================
+   8. SONGS SECTION
+========================================= */
+
+.songs-container {
+    display: flex;
     flex-wrap: wrap;
+    align-items: stretch;
     gap: 25px;
-}
-.video-card {
+
     width: 100%;
-    max-width: 500px;
+}
+
+.information-card {
+    flex: 1 1 250px;
+    min-width: 0;
+
     padding: 15px;
-    background: rgb(231, 228, 235);
+    background: var(--card-background);
+    border-radius: 12px;
+}
+
+.songs-container > h3 {
+    flex-basis: 100%;
+}
+
+.video-card {
+    flex: 1 1 250px;
+    min-width: 0;
+    max-width: 500px;
+
+    padding: 15px;
+    background: var(--card-background);
+
     border-radius: 12px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    box-sizing: border-box;
+
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-4px);
 }
 
 .video-card iframe {
@@ -427,11 +444,21 @@ h3{
     border: none;
     border-radius: 10px;
 }
+
+
+/* Audio card */
+
 .music-card {
-    width: 280px;
+    flex: 1 1 230px;
+    width: 100%;
+    max-width: 280px;
+    min-width: 0;
+
     padding: 15px;
-    background-color: white;
+
+    background-color: var(--card-background);
     border-radius: 12px;
+
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
     text-align: center;
 }
@@ -439,42 +466,46 @@ h3{
 .music-card img {
     width: 100%;
     height: 180px;
-    object-fit: contain;
-    object-position: center top;
-    border-radius: 10px;
-}
 
-.music-card audio {
-    width: 100%;
-    margin-top: 10px;
-}
-.music-card {
-    width: 280px;
-    padding: 15px;
-    background-color: rgb(231, 228, 235);
-    border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    text-align: center;
-}
-
-.music-card img {
-    width: 100%;
-    height: 180px;
     object-fit: cover;
+    object-position: center;
+
     border-radius: 10px;
 }
 
 .music-card audio {
     width: 100%;
+    max-width: 100%;
     margin-top: 10px;
 }
 
-/* MOVIES AND CARTOONS SECTIONS */
+
+/* =========================================
+   9. BOOKS AND MOVIES
+========================================= */
+
+.books-card {
+    width: 100%;
+    padding: 20px;
+    margin: 25px 0;
+
+    background: var(--card-background);
+    border-radius: 12px;
+}
+
+.moviecartoons-container {
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* Movies and cartoons sections */
+
 .entertainment-section {
     width: 100%;
     padding: 30px 20px;
     margin: 30px 0;
-    box-sizing: border-box;
+
     background: #f5f8f2;
     border-radius: 15px;
 }
@@ -491,46 +522,50 @@ h3{
 }
 
 
-/* FLEX CONTAINER */
+/* Video containers */
+
 .video-container {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+
     justify-content: center;
     align-items: stretch;
+
     gap: 20px;
     width: 100%;
 }
 
 
-/* INDIVIDUAL VIDEO CARDS */
-.video-card {
-    flex: 1 1 250px;
-    max-width: 320px;
+/* Movie and cartoon cards */
+
+.video-container .video-card {
+    width: 100%;
+    max-width: 100%;
     min-width: 0;
+
+    padding: 0;
     background: white;
+
     border-radius: 12px;
     overflow: hidden;
+
     box-shadow: 0 3px 12px rgba(0,0,0,0.12);
-    transition: transform 0.3s ease;
 }
 
-.video-card:hover {
-    transform: translateY(-5px);
-}
-
-
-/* MOVIE AND CARTOON IMAGES */
-.video-card > img {
+.video-container .video-card > img {
     width: 100%;
-    height: 250px;
-    object-fit: contain;
+    aspect-ratio: 2 / 3;
+    height: auto;
+
+    object-fit: cover;
     object-position: center;
+
     display: block;
-    background: #eee;
+    background: white;
 }
 
-
-/* VIDEO INFORMATION */
 .video-info {
     padding: 15px;
 }
@@ -544,128 +579,83 @@ h3{
     margin-bottom: 12px;
 }
 
-
-/* VIDEO PLAYER */
 .video-info video {
     width: 100%;
     max-width: 100%;
+
     display: block;
     border-radius: 8px;
+
     background: black;
 }
 
 
-/* TABLETS */
-@media (max-width: 768px) {
-    .entertainment-section {
-        padding: 20px 12px;
-    }
+/* =========================================
+   10. MINISTRIES
+========================================= */
 
-    .video-card {
-        flex: 1 1 220px;
-        max-width: 100%;
-    }
-
-    .video-card > img {
-        height: 220px;
-    }
-}
-
-
-/* MOBILE PHONES */
-@media (max-width: 480px) {
-    .video-container {
-        gap: 15px;
-    }
-
-    .video-card {
-        flex: 1 1 100%;
-        max-width: 100%;
-    }
-
-    .video-card > img {
-        height: 230px;
-    }
-}
-/* MOVIE AND CARTOON POSTERS */
-.video-card > img {
-    display: block;
-    width: 100%;
-    aspect-ratio: 2 / 3;
-    height: auto;
-    object-fit: cover;
-    object-position: center;
-    background: white;
-}
-.video-card {
-    flex: 1 1 250px;
-    max-width: 320px;
-    min-width: 0;
-    overflow: hidden;
-    border-radius: 12px;
-}
-
-/* Ministries section */
 #ministries {
-    padding: 40px 20px;
+    padding: 40px 10px;
     text-align: center;
     scroll-margin-top: 100px;
 }
 
 #ministries h2 {
     margin-bottom: 25px;
-    color:var(--primary--color);
+    color: var(--primary--color);
 }
 
-/* Container holding all ministry cards */
 .ministries-container {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+
     justify-content: center;
     align-items: stretch;
+
     gap: 25px;
 }
 
-/* All four ministry cards */
 .children-card,
 .youth-card,
 .women-card,
 .men-card {
-    flex: 1 1 230px;
-    max-width: 280px;
+    width: 100%;
     min-width: 0;
+
     padding: 15px;
-    background-color: rgb(231, 228, 235);
+
+    background-color: var(--card-background);
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-    box-sizing: border-box;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+
     text-align: center;
     overflow: hidden;
 }
 
-/* Images inside ministry cards */
 .children-card img,
 .youth-card img,
 .women-card img,
 .men-card img {
     width: 100%;
     height: 190px;
+
     object-fit: cover;
     object-position: center;
+
     border-radius: 10px;
-    display: block;
 }
 
-/* Card headings */
 .children-card h3,
 .youth-card h3,
 .women-card h3,
 .men-card h3 {
-    color:var(--primary--dark);
+    color: var(--primary--dark);
     margin-bottom: 12px;
 }
 
-/* Card paragraphs */
 .children-card p,
 .youth-card p,
 .women-card p,
@@ -673,39 +663,19 @@ h3{
     line-height: 1.6;
     font-size: 15px;
 }
-/* Tablets */
-@media (max-width: 850px) {
-    .children-card,
-    .youth-card,
-    .women-card,
-    .men-card {
-        flex: 1 1 250px;
-    }
-}
 
-/* Phones */
-@media (max-width: 550px) {
-    .ministries-container {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .children-card,
-    .youth-card,
-    .women-card,
-    .men-card {
-        width: 100%;
-        max-width: 400px;
-    }
-}
 .join-btn {
     display: inline-block;
+
     margin-top: 15px;
     padding: 10px 25px;
+
     background-color: #387c32;
     color: white;
+
     text-decoration: none;
     border-radius: 25px;
+
     font-weight: bold;
     transition: 0.3s ease;
 }
@@ -715,25 +685,313 @@ h3{
     transform: translateY(-3px);
 }
 
-footer{
+
+/* =========================================
+   11. EVENTS AND UPDATES
+========================================= */
+
+#events-updates {
+    padding: 30px 10px;
+}
+
+.weekly-card,
+.upcoming-card {
+    width: 100%;
+    margin: 20px 0;
+    padding: 20px;
+
+    background: var(--card-background);
+    border-radius: 12px;
+}
+
+.weekly-card ul {
+    padding-left: 25px;
+}
+
+
+/* Announcements from MySQL */
+
+.announcements-section {
+    width: 100%;
+    margin: 30px auto;
+    padding: 20px;
+
+    background: var(--primary--light);
+    border-radius: 15px;
+}
+
+.announcements-section h3 {
+    color: var(--primary--color);
+    margin-bottom: 20px;
+}
+
+#announcements-list {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+
+    gap: 20px;
+}
+
+.announcement-card {
+    width: 100%;
+    min-width: 0;
+
+    padding: 20px;
+
+    background: white;
+    border-radius: 12px;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+
+    overflow-wrap: break-word;
+}
+
+.announcement-card h4 {
+    color: var(--primary--dark);
+    font-size: 1.2rem;
+    margin-top: 0;
+}
+
+.announcement-card p {
+    line-height: 1.7;
+}
+
+.announcement-card img {
+    width: 100%;
+    max-height: 250px;
+
+    object-fit: cover;
+    border-radius: 10px;
+
+    margin-top: 15px;
+}
+
+.announcement-card small {
+    display: block;
+    margin-top: 12px;
+    color: #666;
+}
+
+
+/* =========================================
+   12. FOOTER AND CONTACTS
+========================================= */
+
+footer {
+    width: 100%;
+
     text-align: center;
+
     background-color: var(--primary--dark);
     color: var(--primary--light);
-    
+
+    padding: 30px 15px;
 }
-footer h2{
-    color:aliceblue;
+
+footer h2 {
+    color: aliceblue;
     font-size: 2rem;
-    padding-bottom: 0cap;
 }
-footer p{
+
+footer p {
     color: var(--secondary--color);
-
 }
-footer ul{
+
+footer ul {
     list-style: none;
-    
+    padding: 0;
+}
+
+.us-card {
+    width: 100%;
+    max-width: 500px;
+
+    margin: 20px auto;
+    padding: 20px;
+
+    background: rgba(255,255,255,0.08);
+    border-radius: 12px;
+}
+
+.us-card li {
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.us-card a {
+    color: white;
+    text-decoration: none;
+}
+
+.us-card a:hover {
+    color: var(--secondary--color);
 }
 
 
+/* =========================================
+   13. TABLET RESPONSIVENESS
+========================================= */
 
+@media (max-width: 850px) {
+
+    main {
+        padding: 15px;
+    }
+
+    .main-header {
+        min-height: auto;
+    }
+
+    .main-navigation {
+        width: 95%;
+    }
+
+    .main-navigation ul {
+        gap: 15px;
+    }
+
+    .information-container {
+        gap: 20px;
+    }
+
+    .entertainment-section {
+        padding: 20px 12px;
+    }
+
+}
+
+
+/* =========================================
+   14. MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    .main-header {
+        padding: 20px 10px;
+    }
+
+    .church-title {
+        margin-bottom: 20px;
+    }
+
+    .main-navigation {
+        width: 100%;
+        max-width: 100%;
+
+        padding: 12px 8px;
+        border-radius: 15px;
+    }
+
+    .main-navigation ul {
+        gap: 12px;
+    }
+
+    .main-navigation a {
+        font-size: 13px;
+        gap: 5px;
+    }
+
+    .main-navigation a i {
+        font-size: 14px;
+    }
+
+    .information-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #explanation-card,
+    #direction-card {
+        width: 100%;
+        flex: 1 1 auto;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .songs-container {
+        flex-direction: column;
+    }
+
+    .video-card,
+    .music-card,
+    .bible-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .ministries-container {
+        grid-template-columns: 1fr;
+    }
+
+    .children-card,
+    .youth-card,
+    .women-card,
+    .men-card {
+        max-width: 100%;
+    }
+
+    .announcements-section {
+        padding: 12px;
+    }
+
+    #announcements-list {
+        grid-template-columns: 1fr;
+    }
+
+    .entertainment-section {
+        padding: 15px 10px;
+    }
+
+    .video-container {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        padding: 25px 10px;
+    }
+
+}
+
+
+/* =========================================
+   15. VERY SMALL PHONES
+========================================= */
+
+@media (max-width: 380px) {
+
+    main {
+        padding: 8px;
+    }
+
+    .main-navigation a {
+        font-size: 12px;
+    }
+
+    .service-card {
+        padding: 12px;
+    }
+
+    .service-card th,
+    .service-card td {
+        padding: 8px 3px;
+        font-size: 13px;
+    }
+
+    .announcement-card {
+        padding: 14px;
+    }
+
+}
