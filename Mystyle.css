@@ -411,7 +411,8 @@ main {
     min-width: 0;
 
     padding: 15px;
-    background: var(--card-background);
+    font-size: 1.2rem;
+    background: none;
     border-radius: 12px;
 }
 
@@ -466,9 +467,10 @@ main {
 .music-card img {
     width: 100%;
     height: 180px;
+    aspect-ratio: 37/50;
 
     object-fit: cover;
-    object-position: center;
+    object-position: top;
 
     border-radius: 10px;
 }
@@ -524,69 +526,62 @@ main {
 
 /* Video containers */
 
-.video-container {
-    display: grid;
-
-    grid-template-columns:
-        repeat(auto-fit, minmax(min(100%, 240px), 1fr));
-
+.categories{
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    align-items: stretch;
-
     gap: 20px;
-    width: 100%;
 }
 
-
-/* Movie and cartoon cards */
-
-.video-container .video-card {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-
-    padding: 0;
-    background: white;
-
-    border-radius: 12px;
-    overflow: hidden;
-
-    box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+.category{
+    border:none;
+    background: none;
+    cursor:pointer;
+    font-size: 18px;
 }
 
-.video-container .video-card > img {
-    width: 100%;
-    aspect-ratio: 2 / 3;
-    height: auto;
-
+.category img{
+    display: block;
+    width: 200px;
+    height: 250px;
     object-fit: cover;
-    object-position: center;
-
-    display: block;
-    background: white;
+    border-radius: 10px;
 }
 
-.video-info {
-    padding: 15px;
+
+/* =========================================
+   NEW: MOVIE AND CARTOON BUTTON STYLING
+========================================= */
+
+.category {
+    padding: 10px;
+    border-radius: 12px;
+    transition: 0.3s ease;
 }
 
-.video-info h3 {
-    margin-bottom: 8px;
-    color: var(--primary--dark);
+.category:hover {
+    transform: translateY(-5px);
+    background-color: var(--card-background);
 }
 
-.video-info p {
-    margin-bottom: 12px;
+.category.active {
+    border: 3px solid var(--secondary--color);
+    transform: scale(1.03);
 }
 
-.video-info video {
-    width: 100%;
-    max-width: 100%;
+/* Hide inactive movie/cartoon content */
 
-    display: block;
-    border-radius: 8px;
+.list[hidden] {
+    display: none;
+}
 
-    background: black;
+/* Display the selected movie/cartoon content */
+
+.list:not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+    gap: 20px;
+    margin-top: 25px;
 }
 
 
