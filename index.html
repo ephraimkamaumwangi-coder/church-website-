@@ -8,6 +8,7 @@
 
     <title>CCI Mutitu</title>
 
+    <!-- CSS -->
     <link rel="stylesheet" href="Mystyle.css">
 
     <!-- Font Awesome -->
@@ -17,18 +18,22 @@
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
         rel="stylesheet">
+
+    <!-- JavaScript -->
+    <script src="my.js" defer></script>
 </head>
 
 <body>
 
-    <!-- HEADER -->
+    <!-- ================= HEADER ================= -->
+
     <header class="main-header">
 
         <div class="header-content">
 
             <h1 class="church-title">
                 Christian Church International
-                <span>Mutito</span>
+                <span>Mutitu</span>
             </h1>
 
             <div class="welcome-section">
@@ -105,10 +110,13 @@
     </header>
 
 
-    <!-- MAIN CONTENT -->
+    <!-- ================= MAIN CONTENT ================= -->
+
     <main id="home">
 
-        <!-- ABOUT SECTION -->
+
+        <!-- ================= ABOUT SECTION ================= -->
+
         <section id="about-us">
 
             <h2>About Us</h2>
@@ -125,9 +133,9 @@
 
                     <p>
                         We are a branch of CCI fellowships started and
-                        founded by Archbishop David Mulandi.
+                        founded by Archbishop Mulandi.
 
-                        We are a family that love to see everyone
+                        We are a family that loves to see everyone
                         thriving and prospering in everything they do
                         by teaching the truths concerning man and Christ.
 
@@ -138,12 +146,15 @@
 
                 </div>
 
+
                 <div id="direction-card">
 
                     <h3>Location</h3>
 
-                    We are located in Kenya, Muranga County,
-                    Kandara Sub-county at Mutitu village in Ithiru Ward.
+                    <p>
+                        We are located in Mutitu, Kandara,
+                        Murang'a County, Kenya.
+                    </p>
 
                 </div>
 
@@ -152,14 +163,18 @@
         </section>
 
 
-        <!-- SERVICES SECTION -->
+
+        <!-- ================= SERVICES SECTION ================= -->
+
         <section id="services">
 
             <h2>Our Services</h2>
 
             <div class="service-container">
 
+
                 <!-- ORDER OF SERVICE -->
+
                 <div class="service-card" id="order-card">
 
                     <h3>Order of Service</h3>
@@ -217,12 +232,15 @@
                 </div>
 
 
+
                 <!-- LIVE SERVICE -->
+
                 <div class="service-card" id="live-card">
 
                     <h3>Watch Live</h3>
 
-                    <img src="images/men.jpg" alt="Church service">
+                    <img src="images/men.jpg"
+                        alt="Church service">
 
                     <p>
                         Join us from any place, nourish your spirit
@@ -231,6 +249,7 @@
 
                     <a href="https://youtube.com"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="youtube-btn">
 
                         Go Live
@@ -240,12 +259,15 @@
                 </div>
 
 
+
                 <!-- PAST SERVICES -->
+
                 <div class="service-card" id="past-card">
 
                     <h3>Past Services</h3>
 
-                    <img src="images/worshiper.jpg" alt="Past church service">
+                    <img src="images/worshiper.jpg"
+                        alt="Past church service">
 
                     <p>
                         Click the button below to watch any past
@@ -254,6 +276,7 @@
 
                     <a href="https://youtube.com"
                         target="_blank"
+                        rel="noopener noreferrer"
                         class="youtube-btn">
 
                         Watch Past Services
@@ -267,7 +290,9 @@
         </section>
 
 
-        <!-- RESOURCES SECTION -->
+
+        <!-- ================= RESOURCES SECTION ================= -->
+
         <section id="resources">
 
             <div class="resources-container">
@@ -275,18 +300,22 @@
                 <h2>Resources</h2>
 
                 <p>
-                    Faith grows by hearing and hearing the word of God.
+                    Faith grows by hearing and hearing the Word of God.
                 </p>
 
 
+
                 <!-- BIBLE -->
+
                 <div class="bible-card">
 
                     <h3>Bible</h3>
 
                     <a href="bible.html">
+
                         <img src="images/bible.jpg"
                             alt="Open the Holy Bible">
+
                     </a>
 
                     <h3>Read the Bible</h3>
@@ -302,7 +331,9 @@
                 </div>
 
 
+
                 <!-- SONGS -->
+
                 <div class="songs-container">
 
                     <h3>Songs</h3>
@@ -325,7 +356,9 @@
                     </div>
 
 
+
                     <!-- VIDEO SONGS -->
+
                     <div class="video-card">
 
                         <h3>Welcome to Heart-Lifting Moments</h3>
@@ -341,19 +374,23 @@
                     </div>
 
 
+
                     <!-- AUDIO SONGS -->
+
                     <div class="music-card">
 
-                        Audios
+                        <h3>Audios</h3>
 
                         <img src="images/Min Sunmisola Agbebi.jpg"
                             alt="Worship the Lord">
 
                         <h3>Worship & Praise Songs</h3>
 
-                        <p>Listen to our worship music.</p>
+                        <p>
+                            Listen to our worship music.
+                        </p>
 
-                        <audio controls>
+                        <audio controls preload="metadata">
 
                             <source src="music/worship-song.mp3"
                                 type="audio/mpeg">
@@ -367,7 +404,9 @@
                 </div>
 
 
+
                 <!-- CHRISTIAN BOOKS -->
+
                 <div class="books-card">
 
                     <h3>Christian Books</h3>
@@ -381,148 +420,75 @@
                 </div>
 
 
-                <!-- MOVIES AND CARTOONS -->
+
+                <!-- ================= MOVIES AND CARTOONS ================= -->
+
+                <h2>Films</h2>
+
                 <div class="moviecartoons-container">
 
                     <h3>Christian Movies & Cartoons</h3>
 
                     <p>
-                        Increase your faith through Christian films.
+                        Grow your faith through Christian films.
                     </p>
 
-                    <div class="cartoons-card">
-                        <p>Cartoons</p>
-                    </div>
+
+                    <section id="movie-categories"
+                        class="entertainment-section">
 
 
-                    <!-- MOVIES -->
-                    <section id="movies" class="entertainment-section">
+                        <!-- CATEGORY BUTTONS -->
 
-                        <h2>Movies</h2>
+                        <div class="categories">
 
-                        <p>Enjoy movies available in our collection.</p>
-
-                        <div class="video-container">
-
-                            <div class="video-card">
-
-                                <img src="images/Overcomer.jpg"
-                                    alt="Movie poster">
-
-                                <div class="video-info">
-
-                                    <h3>Movie Title One</h3>
-
-                                    <p>
-                                        An inspiring movie for everyone.
-                                    </p>
-
-                                    <video controls preload="none"
-                                        poster="images/movie1.jpg">
-
-                                        <source src="videos/movie1.mp4"
-                                            type="video/mp4">
-
-                                        Your browser does not support video.
-
-                                    </video>
-
-                                </div>
-
-                            </div>
-
-
-                            <div class="video-card">
-
-                                <img src="images/miracle.jpg"
-                                    alt="Movie poster">
-
-                                <div class="video-info">
-
-                                    <h3>Movie Title Two</h3>
-
-                                    <p>
-                                        Enjoy this movie from our collection.
-                                    </p>
-
-                                    <video controls preload="none"
-                                        poster="images/movie2.jpg">
-
-                                        <source src="videos/movie2.mp4"
-                                            type="video/mp4">
-
-                                    </video>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </section>
-
-
-                    <!-- CARTOONS -->
-                    <section id="cartoons" class="entertainment-section">
-
-                        <h2>Cartoons</h2>
-
-                        <p>
-                            Fun and entertaining cartoons for children.
-                        </p>
-
-                        <div class="video-container">
-
-                            <div class="video-card">
+                            <button
+                                type="button"
+                                class="category"
+                                data-show="cartoons">
 
                                 <img src="images/Jesus.jpg"
-                                    alt="Cartoon poster">
+                                    alt="Story of Jesus">
 
-                                <div class="video-info">
+                                <span>Cartoons</span>
 
-                                    <h3>Cartoon Title One</h3>
-
-                                    <p>
-                                        Enjoy this exciting cartoon.
-                                    </p>
-
-                                    <video controls preload="none">
-
-                                        <source src="videos/cartoon1.mp4"
-                                            type="video/mp4">
-
-                                    </video>
-
-                                </div>
-
-                            </div>
+                            </button>
 
 
-                            <div class="video-card">
+                            <button
+                                type="button"
+                                class="category"
+                                data-show="movies">
 
-                                <img src="images/king david.jpg"
-                                    alt="Cartoon poster">
+                                <img src="images/Overcomer.jpg"
+                                    alt="Christian movie">
 
-                                <div class="video-info">
+                                <span>Movies</span>
 
-                                    <h3>Cartoon Title Two</h3>
-
-                                    <p>
-                                        A wonderful cartoon for children.
-                                    </p>
-
-                                    <video controls preload="none">
-
-                                        <source src="videos/cartoon2.mp4"
-                                            type="video/mp4">
-
-                                    </video>
-
-                                </div>
-
-                            </div>
+                            </button>
 
                         </div>
+
+
+
+                        <!-- CARTOONS LIST -->
+
+                        <div id="cartoons" class="list" hidden>
+
+                            <!-- Add cartoon cards here -->
+
+                        </div>
+
+
+
+                        <!-- MOVIES LIST -->
+
+                        <div id="movies" class="list" hidden>
+
+                            <!-- Add movie cards here -->
+
+                        </div>
+
 
                     </section>
 
@@ -533,14 +499,18 @@
         </section>
 
 
-        <!-- MINISTRIES SECTION -->
+
+        <!-- ================= MINISTRIES SECTION ================= -->
+
         <section id="ministries">
 
             <h2>Ministries</h2>
 
             <div class="ministries-container">
 
+
                 <!-- CHILDREN -->
+
                 <div class="children-card">
 
                     <h3>Children Ministry</h3>
@@ -558,7 +528,9 @@
                     </p>
 
                     <a href="https://wa.me/254717101762?text=I%20would%20like%20to%20join%20the%20Children%20Ministry"
-                        class="join-btn">
+                        class="join-btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
 
                         Join Us
 
@@ -567,7 +539,9 @@
                 </div>
 
 
+
                 <!-- YOUTH -->
+
                 <div class="youth-card">
 
                     <h3>Youth Ministries</h3>
@@ -580,7 +554,9 @@
                     </p>
 
                     <a href="https://wa.me/254717101762?text=I%20would%20like%20to%20join%20the%20Youth%20Ministry"
-                        class="join-btn">
+                        class="join-btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
 
                         Join Us
 
@@ -589,7 +565,9 @@
                 </div>
 
 
+
                 <!-- WOMEN -->
+
                 <div class="women-card">
 
                     <h3>Women Ministry</h3>
@@ -603,7 +581,9 @@
                     </p>
 
                     <a href="https://wa.me/254717101762?text=I%20would%20like%20to%20join%20the%20Women%20Ministry"
-                        class="join-btn">
+                        class="join-btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
 
                         Join Us
 
@@ -612,12 +592,15 @@
                 </div>
 
 
+
                 <!-- MEN -->
+
                 <div class="men-card">
 
                     <h3>Men Ministry</h3>
 
-                    <img src="images/menn.jpg" alt="Men ministry">
+                    <img src="images/menn.jpg"
+                        alt="Men ministry">
 
                     <p>
                         Joshua's group. We believe in establishing
@@ -631,7 +614,9 @@
                     </p>
 
                     <a href="https://wa.me/254717101762?text=I%20would%20like%20to%20join%20the%20Men%20Ministry"
-                        class="join-btn">
+                        class="join-btn"
+                        target="_blank"
+                        rel="noopener noreferrer">
 
                         Join Us
 
@@ -644,23 +629,31 @@
         </section>
 
 
-        <!-- EVENTS AND UPDATES SECTION -->
+
+        <!-- ================= EVENTS AND UPDATES ================= -->
+
         <section id="events-updates">
 
             <h2>Events and Updates</h2>
 
 
+
             <!-- WEEKLY EVENTS -->
+
             <div class="weekly-card">
 
                 <h3>Weekly Events</h3>
 
-                <p>Welcome to our weekly gatherings.</p>
+                <p>
+                    Welcome to our weekly gatherings.
+                </p>
 
                 <ul>
 
                     <li>Intercessory Monday</li>
+
                     <li>Wednesday fellowship</li>
+
                     <li>Friday prayers</li>
 
                 </ul>
@@ -668,17 +661,23 @@
             </div>
 
 
+
             <!-- UPCOMING EVENTS -->
+
             <div class="upcoming-card">
 
                 <h3>Upcoming Events</h3>
 
-                <p>Youth camp at Kamahuha Girls.</p>
+                <p>
+                    Youth camp at Kamahuha Girls.
+                </p>
 
             </div>
 
 
+
             <!-- ANNOUNCEMENTS FROM MYSQL -->
+
             <div class="announcements-section">
 
                 <h3>Latest Announcements</h3>
@@ -696,10 +695,11 @@
     </main>
 
 
-    <!-- FOOTER -->
+
+    <!-- ================= FOOTER ================= -->
+
     <footer>
 
-        <!-- CONTACTS SECTION -->
         <section id="contacts">
 
             <h2>Contact Us</h2>
@@ -714,47 +714,70 @@
 
                     <li>
                         <strong>Phone:</strong>
+
                         <a href="tel:+2546578765">
                             +2546578765
                         </a>
                     </li>
 
+
                     <li>
                         <strong>Email:</strong>
+
                         <a href="mailto:your-email@example.com">
                             your-email@example.com
                         </a>
                     </li>
 
+
                     <li>
                         <strong>TikTok:</strong>
+
                         <a href="https://www.tiktok.com/@cci-Mutitu"
-                            target="_blank">
+                            target="_blank"
+                            rel="noopener noreferrer">
+
                             @cci-Mutitu
+
                         </a>
                     </li>
+
 
                     <li>
                         <strong>Facebook:</strong>
+
                         <a href="https://www.facebook.com/cci-Mutitu"
-                            target="_blank">
+                            target="_blank"
+                            rel="noopener noreferrer">
+
                             CCI-Mutitu
+
                         </a>
                     </li>
+
 
                     <li>
                         <strong>YouTube:</strong>
+
                         <a href="https://www.youtube.com/@cci-Mutitu"
-                            target="_blank">
+                            target="_blank"
+                            rel="noopener noreferrer">
+
                             CCI-Mutitu
+
                         </a>
                     </li>
 
+
                     <li>
                         <strong>Instagram:</strong>
+
                         <a href="https://www.instagram.com/cci-MutituKenya"
-                            target="_blank">
+                            target="_blank"
+                            rel="noopener noreferrer">
+
                             @cci-MutituKenya
+
                         </a>
                     </li>
 
@@ -765,115 +788,6 @@
         </section>
 
     </footer>
-
-
-    <!-- ANNOUNCEMENTS API JAVASCRIPT -->
-    <script>
-
-        async function loadAnnouncements() {
-
-            const container =
-                document.getElementById('announcements-list');
-
-            try {
-
-                const response = await fetch(
-                    'http://localhost:3000/api/announcements'
-                );
-
-                if (!response.ok) {
-                    throw new Error('Could not retrieve announcements');
-                }
-
-                const data = await response.json();
-
-                container.innerHTML = '';
-
-                if (data.success && data.announcements.length > 0) {
-
-                    data.announcements.forEach(announcement => {
-
-                        const card = document.createElement('div');
-
-                        card.className = 'announcement-card';
-
-
-                        // Announcement title
-                        const title = document.createElement('h4');
-
-                        title.textContent = announcement.title;
-
-
-                        // Announcement content
-                        const content = document.createElement('p');
-
-                        content.textContent = announcement.content;
-
-
-                        card.appendChild(title);
-
-                        card.appendChild(content);
-
-
-                        // Announcement image
-                        if (announcement.image_url) {
-
-                            const image = document.createElement('img');
-
-                            image.src = announcement.image_url;
-
-                            image.alt = announcement.title;
-
-                            image.onerror = function () {
-                                this.style.display = 'none';
-                            };
-
-                            card.appendChild(image);
-
-                        }
-
-
-                        // Date
-                        if (announcement.created_at) {
-
-                            const date = document.createElement('small');
-
-                            date.textContent =
-                                new Date(announcement.created_at)
-                                    .toLocaleDateString();
-
-                            card.appendChild(date);
-
-                        }
-
-
-                        container.appendChild(card);
-
-                    });
-
-                } else {
-
-                    container.textContent =
-                        'No announcements available at the moment.';
-
-                }
-
-            } catch (error) {
-
-                console.error('Announcements error:', error);
-
-                container.textContent =
-                    'Unable to load announcements. Please try again later.';
-
-            }
-
-        }
-
-
-        // Load announcements when the page opens
-        loadAnnouncements();
-
-    </script>
 
 </body>
 </html>
